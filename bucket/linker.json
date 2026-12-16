@@ -1,22 +1,22 @@
 {
-    "version": "2.0.21",
+    "version": "2.0.22",
     "description": "P2P打洞(UDP+TCP、IPv4+IPv6) + 服务器转发实现的异地组网、内网穿透工具。",
     "homepage": "https://github.com/snltty/linker",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/snltty/linker/releases/download/v2.0.21/linker-win-x64.zip",
-            "hash": "23a677a773e5e951d7287e378e03c8278a2564f17b6e2da31d38781778a25cd9",
+            "url": "https://github.com/snltty/linker/releases/download/v2.0.22/linker-win-x64.zip",
+            "hash": "c853cd743f0c4f8eab026ffb4542b8ad9adfba0fdf3f654186d5d13199312ec8",
             "extract_dir": "linker-win-x64"
         },
         "32bit": {
-            "url": "https://github.com/snltty/linker/releases/download/v2.0.21/linker-win-x86.zip",
-            "hash": "e273799236cb4345be91494914ffb9e5d29610c348e888108504230e79a34143",
+            "url": "https://github.com/snltty/linker/releases/download/v2.0.22/linker-win-x86.zip",
+            "hash": "dcb2fc93323619c759033d225424af5e9145e0b1f3cc568f16910eedfa49b160",
             "extract_dir": "linker-win-x86"
         },
         "arm64": {
-            "url": "https://github.com/snltty/linker/releases/download/v2.0.21/linker-win-arm64.zip",
-            "hash": "0e87d9aad8a9ef2233b4d05954cef86f4b5224317ce3aeb8b53d09b97f64e6fa",
+            "url": "https://github.com/snltty/linker/releases/download/v2.0.22/linker-win-arm64.zip",
+            "hash": "32380f7a59d51c3989901a0fd3b42bcb78eb4ae5a0af10a6d90d0f00d28c314f",
             "extract_dir": "linker-win-arm64"
         }
     },
