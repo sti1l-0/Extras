@@ -1,12 +1,12 @@
 {
-    "version": "0.2.3",
+    "version": "0.3.0",
     "description": "Embyv — Dark-theme Emby + mpv Desktop Media Client",
     "homepage": "https://github.com/sti1l-0/embyv",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sti1l-0/embyv/releases/download/v0.2.3/Embyv-Portable-win-x64.zip",
-            "hash": "c3cfdb1c06e2b656017d83f872e6e1b6cef34f98e34598b331b13c39e2ee65db"
+            "url": "https://github.com/sti1l-0/embyv/releases/download/v0.3.0/Embyv-Portable-win-x64.zip",
+            "hash": "0fd3e2431d43eca4034086b31d7ca5d311d7db4dc6809ae71cbad0c55afab156"
         }
     },
     "extract_dir": "Embyv-Portable",
