@@ -1,12 +1,12 @@
 {
-    "version": "1.3.1",
+    "version": "2.0.0",
     "description": "A-SOUL 开源联机桌宠软件，支持同桌联机、双形态皮肤与键鼠手柄驱动。",
     "homepage": "https://github.com/LEN5010/AsoulTappo",
     "license": "GPL-2.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/LEN5010/AsoulTappo/releases/download/v1.3.1/AsoulTappo_1.3.1_x64-setup.exe#/dl.7z",
-            "hash": "39b3bf19108e8215679997c15107d0febd54216b5993a7cf4693f0cba041215d"
+            "url": "https://github.com/LEN5010/AsoulTappo/releases/download/v2.0.0/AsoulTappo_2.0.0_x64-setup.exe#/dl.7z",
+            "hash": "28637bcf222794cbe9fdd973c913b1f863b4a8b997ac5b9051fe8546439d2052"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\" -Force -Recurse -ErrorAction SilentlyContinue",
