@@ -1,12 +1,12 @@
 {
-    "version": "3.2.1",
+    "version": "3.2.2",
     "description": "A-SOUL 粉丝的聚合客户端，提供动态、二创、音乐与日历。",
     "homepage": "https://github.com/LEN5010/Asasfans-Next",
     "license": "GPL-2.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/LEN5010/Asasfans-Next/releases/download/v3.2.1/Asasfans-Next-v3.2.1-windows-x64.zip",
-            "hash": "60865344cfbfed73f54daaa7fca30f27314cfb9b57a0dc102a7dd92505176eb4"
+            "url": "https://github.com/LEN5010/Asasfans-Next/releases/download/v3.2.2/Asasfans-Next-v3.2.2-windows-x64.zip",
+            "hash": "b211eab324bb93d38777420ec55964377377bf0bf65df65f4d4292ee382cd040"
         }
     },
     "shortcuts": [
