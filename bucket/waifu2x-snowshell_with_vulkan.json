@@ -1,5 +1,5 @@
 {
-    "version": "2.6.1",
+    "version": "2.6.2",
     "description": "GUI Shell for waifu2x-converter-cpp, realesrgan-ncnn-vulkan, realcugan-ncnn-vulkan and waifu2x-ncnn-vulkan.",
     "homepage": "https://github.com/YukihoAA/waifu2x_snowshell",
     "license": "MIT",
@@ -12,8 +12,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/YukihoAA/waifu2x_snowshell/releases/download/v2.6.1/waifu2x-snowshell_v2.6.1_with_vulkan.zip",
-            "hash": "07ac089188c9ee2ae0f0f212ae9516ea40fdcab50ebf08d9d6e311e12d166a5d"
+            "url": "https://github.com/YukihoAA/waifu2x_snowshell/releases/download/v2.6.2/waifu2x-snowshell_v2.6.2_with_vulkan.zip",
+            "hash": "c0e7a7becad5d86e431ae61a87d0bd419b5007fd3d7c670d0ddc6422f5a52d32"
         }
     },
     "pre_install": [
