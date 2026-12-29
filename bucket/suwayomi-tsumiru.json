@@ -1,12 +1,12 @@
 {
-    "version": "1.8.0",
+    "version": "1.8.1",
     "description": "A manga and webtoon reader for your Suwayomi server.",
     "homepage": "https://tsumiru.app",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.8.0/tsumiru-v1.8.0-windows-x64.zip",
-            "hash": "d929ef80b71cd986928078069ee34c048c171bfeddd1e0f0d906c0bc49be73f9"
+            "url": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.8.1/tsumiru-v1.8.1-windows-x64.zip",
+            "hash": "605028b05bc8bd093e4ab10c1fb624319e4fc94b95fa6463b570015e21fe952d"
         }
     },
     "shortcuts": [
